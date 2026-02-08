@@ -1,0 +1,35 @@
+{
+  "elements": [
+    {
+      "task": {
+        "richTexts": [
+          {
+            "text": "task01",
+            "formats": {
+              "textColor": "COLOR_ORANGE",
+              "italic": true
+            }
+          }
+        ],
+        "participants": [
+          {
+            "mentionId": "212121",
+            "name": "task01",
+            "userId": "1283740183371448324"
+          }
+        ],
+        "reminder": {
+          "creatorId": "1283740183371448324",
+          "dueTime": 1720072800,
+          "reminderEnabled": true,
+          "timeEnabled": true,
+          "reminderTime": 1720072800
+        }
+      },
+      "file": {
+        "objKey": "pZTvAvjZeIMa8yJNOtZx31DfeDVipFTqNt4VEoz7Z+3kJPM++4Y49q2QSYPvchcBE6Yd2JPDRdKPoTE9iJVrFODsPKVfIBHWYibNUkCgouQIu0XPW41ttUwDD/hD/I+AasZVcCsNuiT3ystQsQfH71u+FWfmECtnUhbSt/e8SLLF0DwyU9zDtEG/wo9svLkSC3hsvO50XCBIJfjCeYcw4FsWo4qxEYMLkoJPs8yLqtGSzCTdiaKUJFT+odrSK81YxKkRBLEl0Rl9NSh02kF2PYGRipD1"
+    }
+    }
+  ],
+  "parentId": "trIW15J3J51NvaHIKtTnxt"
+}
